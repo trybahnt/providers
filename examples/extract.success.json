@@ -1,0 +1,7 @@
+{
+  "statusCode": 200,
+  "page": {
+    "source": "https://guide.example.com/eastmere",
+    "article": "The Eastmere station entrance faces the square."
+  }
+}

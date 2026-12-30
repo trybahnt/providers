@@ -1,0 +1,4 @@
+{
+  "operation": "example.web.search@1",
+  "input": { "query": "Eastmere station", "limit": 2, "minimum": 1 }
+}

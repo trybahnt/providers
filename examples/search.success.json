@@ -1,0 +1,19 @@
+{
+  "items": [
+    {
+      "title": "Eastmere station",
+      "link": "https://guide.example.com/eastmere?utm_source=demo",
+      "summary": "Station information for Eastmere."
+    },
+    {
+      "title": "Eastmere station guide",
+      "link": "https://guide.example.com/eastmere#access",
+      "summary": "Access information."
+    },
+    {
+      "title": "Eastmere timetable",
+      "link": "https://guide.example.com/times",
+      "summary": "Sample train times."
+    }
+  ]
+}

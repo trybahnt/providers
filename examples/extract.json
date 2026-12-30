@@ -1,0 +1,11 @@
+{
+  "kind": "extract",
+  "id": "example.web.extract@1",
+  "endpoint": "https://read.example.com/v1/content",
+  "unit": "request",
+  "url": "address",
+  "multiple": false,
+  "status": ["statusCode"],
+  "sourceUrls": [["page", "source"]],
+  "text": ["page", "article"]
+}

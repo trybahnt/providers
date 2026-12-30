@@ -1,0 +1,4 @@
+{
+  "operation": "example.weather.current@1",
+  "input": { "city": "Eastmere", "metric": true }
+}

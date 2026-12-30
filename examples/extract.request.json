@@ -1,0 +1,4 @@
+{
+  "operation": "example.web.extract@1",
+  "input": { "url": "https://guide.example.com/eastmere" }
+}

@@ -1,0 +1,28 @@
+{
+  "format": 1,
+  "provider": "example",
+  "origin": "https://weather.example.com",
+  "auth": "x-api-key",
+  "protocol": "json",
+  "unit": "request",
+  "operations": [
+    {
+      "id": "example.weather.current@1",
+      "description": "Current conditions for one city",
+      "method": "GET",
+      "path": "/v1/current",
+      "params": { "city": "string", "metric": "boolean" },
+      "required": ["city"],
+      "resultPath": ["result", "conditions"]
+    },
+    {
+      "id": "example.weather.forecast@1",
+      "description": "Forecast for one city",
+      "method": "POST",
+      "path": "/v1/forecast",
+      "params": { "city": "string", "days": "integer" },
+      "required": ["city", "days"],
+      "resultPath": ["result", "forecast"]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "result": {
+    "conditions": { "sky": "clear", "temperature": 17 },
+    "station": "fictional-01"
+  }
+}

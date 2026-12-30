@@ -1,0 +1,57 @@
+{
+  "name": "@bahnt/provider-kit",
+  "version": "0.0.1",
+  "description": "Validate Bahnt provider declarations and replay synthetic responses offline.",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/trybahnt/providers.git"
+  },
+  "homepage": "https://github.com/trybahnt/providers#readme",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./schema.json": "./dist/schema.json"
+  },
+  "bin": {
+    "bahnt-provider": "bin/cli.mjs"
+  },
+  "files": [
+    "bin/cli.mjs",
+    "dist/index.js",
+    "dist/index.d.ts",
+    "dist/schema.js",
+    "dist/schema.d.ts",
+    "dist/schema.json",
+    "examples/weather.json",
+    "examples/weather.request.json",
+    "examples/weather.success.json",
+    "examples/weather.failure.json",
+    "examples/search.json",
+    "examples/search.request.json",
+    "examples/search.success.json",
+    "examples/search.failure.json",
+    "examples/extract.json",
+    "examples/extract.request.json",
+    "examples/extract.success.json",
+    "examples/extract.failure.json",
+    "CONTRIBUTING.md"
+  ],
+  "scripts": {
+    "build": "tsc && node scripts/schema.mjs",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "prepack": "npm test"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "dependencies": {
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "typescript": "7.1.2"
+  }
+}

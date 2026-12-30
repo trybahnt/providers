@@ -1,0 +1,14 @@
+{
+  "kind": "search",
+  "id": "example.web.search@1",
+  "endpoint": "https://search.example.com/v1/search",
+  "unit": "request",
+  "method": "GET",
+  "query": "q",
+  "count": "limit",
+  "maxResults": 5,
+  "results": ["items"],
+  "title": "title",
+  "url": "link",
+  "snippet": "summary"
+}
